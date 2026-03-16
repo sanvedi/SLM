@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+models/
+data/
+*.egg-info/
+.venv/
